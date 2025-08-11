@@ -1,0 +1,36 @@
+file_name,text
+resume1.pdf,"Name: John Doe  
+Email: john.doe@example.com  
+ 
+Summary:  
+Enthusiastic Data Science graduate with a focus on NLP and predictive modeling.  
+ 
+Skills:  
+- Python, Pandas, Numpy, Scikit -learn, NLTK  
+- Machine Learning, Data Visualization  
+- Git, SQL  
+ 
+Experience:  
+- Built a movie recommendation system using collaborative filtering.  
+- Created a chatbot using Python and NLTK.  
+ 
+Education:  
+BSc in Data Science, University of Example, 2023  "
+resume2.pdf,"Name: Jane Smith  
+Email: jane.smith@example.com  
+ 
+Summary:  
+Software Engineer with a passion for AI and data analytics.  
+ 
+Skills:  
+- Python, TensorFlow, Keras  
+- Natural Language Processing  
+- Data Cleaning, Feature Engineering  
+- Docker, AWS  
+ 
+Experience:  
+- Developed an image classification model using CNNs.  
+- Automated resume screening process using TF -IDF and cosine similarity.  
+ 
+Education:  
+BEng in Computer Engineering, Example Tech, 2022  "

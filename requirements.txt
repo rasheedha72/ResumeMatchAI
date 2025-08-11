@@ -1,0 +1,12 @@
+streamlit
+pandas
+PyPDF2
+docx2txt
+scikit-learn
+nltk
+spacy
+sentence-transformers
+joblib
+tqdm
+langdetect
+deep-translator
